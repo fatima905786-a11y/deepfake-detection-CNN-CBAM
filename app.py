@@ -53,7 +53,7 @@ def build_cbam_model(input_shape=(64, 64, 3)):
 @st.cache_resource
 def load_model():
     model = build_cbam_model()
-    model.load_weights("cbam_weights_final.weights.h5")
+    model.load_weights("cbam_weights.weights.h5")
     return model
 
 
